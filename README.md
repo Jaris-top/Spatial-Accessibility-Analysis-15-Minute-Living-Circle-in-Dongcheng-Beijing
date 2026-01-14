@@ -35,7 +35,7 @@ The first layer, in light purple, depicted the street network accessible within 
 
 3. Visualization Result
 
-![Analysis Map](images/Analysis_Result_Map.png)
+<img width="2787" height="4062" alt="北京8" src="https://github.com/user-attachments/assets/404017ef-ae26-499e-a4ae-3f99fdf5382c" />
 
 The following conclusions may be drawn from the diagram above:
 
