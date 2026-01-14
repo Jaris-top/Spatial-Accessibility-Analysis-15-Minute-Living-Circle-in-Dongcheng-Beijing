@@ -1,7 +1,10 @@
 # Spatial-Accessibility-Analysis-15-Minute-Living-Circle-in-Dongcheng-Beijing
 This project quantitatively assessed the implementation of the ‘15-minute living circle’ initiative for residents in Beijing's Dongcheng District. Unlike traditional straight-line distance analysis, I employed topological network analysis to simulate actual resident activity patterns as closely as possible.
+
 The methodology primarily utilised Python (OSMnx) to facilitate data extraction and computation, encompassing retail outlet distribution points and population density data. Graph theory algorithms were applied to calculate 15-minute (approximately 1000-metre) walking isochrones for stores. Concurrently, residential building distribution points were extracted to generate population density heatmaps, employing population distribution as a variable.
+
 Overlaying these reveals a strong positive correlation between commercial supply and population demand along main thoroughfares, indicating that market mechanisms allocate sufficient resources in urban areas. However, significant spatial mismatches were identified within the hutongs of older neighbourhoods. Despite extremely high residential density, certain areas exhibit distinct service blind spots compared to main roads, where residents cannot access basic services within 15 minutes.
+
 The QGIS mapping clearly reveals the limitations of macro-level planning, underscoring the necessity of micro-renewal in urban development. Considering solely the variables and issues identified in this project, future planning should prioritise embedding service points within these ‘blind spots’ to address residents' accessibility concerns.
 
 ![Python](https://img.shields.io/badge/Language-Python_3.8-blue)
